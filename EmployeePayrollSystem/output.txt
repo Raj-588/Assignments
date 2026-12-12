@@ -1,0 +1,17 @@
+=== Employee Details ===
+Name: Rahul | ID: 101
+Total Pay: 85000.0
+Bonus: 10000.0
+
+Name: Priya | ID: 102
+Total Pay: 12000.0
+
+=== Overloaded displayInfo ===
+rahul.displayInfo(true):
+Name: Rahul | ID: 101
+Total Pay: 85000.0
+Bonus: 10000.0
+
+rahul.displayInfo(false):
+Name: Rahul | ID: 101
+Total Pay: 85000.0
