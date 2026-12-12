@@ -1,0 +1,47 @@
+=== Report Card ===
+Name: Rahul++
+Roll Number: 101
+Math: 85.0
+Science: 72.0
+English: 90.0
+Percentage: 82.33%
+Grade: A
+===================
+
+Trying invalid scores for Rahul++:
+Error: Math score 150.0 is invalid. It must be between 0 and 100. Score not updated.
+Error: Science score -5.0 is invalid. It must be between 0 and 100. Score not updated.
+Error: English score NaN is invalid. It must be between 0 and 100. Score not updated.
+Math is still 85.0, Science is still 72.0, English is still 90.0
+
+=== Report Card ===
+Name: Priya
+Roll Number: 102
+Math: 100.0
+Science: 0.0
+English: 80.0
+Percentage: 60.00%
+Grade: B
+===================
+
+=== Report Card ===
+Name: Amit
+Roll Number: 103
+Math: 45.0
+Science: 40.0
+English: 38.0
+Percentage: 41.00%
+Grade: C
+===================
+
+=== Report Card ===
+Name: Neha
+Roll Number: 104
+Math: 30.0
+Science: 25.0
+English: 50.0
+Percentage: 35.00%
+Grade: F
+===================
+
+Read through getters: Rahul++ (roll 101) has grade A
